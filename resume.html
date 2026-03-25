@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Resume Builder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Create Your Resume</h1>
+
+<div class="form">
+
+<h2>Personal Details</h2>
+<input id="name" placeholder="Full Name">
+<input id="email" placeholder="Email">
+<input id="phone" placeholder="Phone">
+<input id="address" placeholder="Address">
+
+<h2>Career Objective</h2>
+<textarea id="objective"></textarea>
+
+<h2>Education</h2>
+
+<h3>10th</h3>
+<input id="school10" placeholder="School">
+<input id="year10" placeholder="Year">
+<input id="marks10" placeholder="Marks">
+
+<h3>12th</h3>
+<input id="school12" placeholder="College">
+<input id="year12" placeholder="Year">
+<input id="marks12" placeholder="Marks">
+
+<h3>Graduation</h3>
+<input id="college" placeholder="College">
+<input id="degree" placeholder="Degree">
+<input id="yearGrad" placeholder="Year">
+
+<h2>Skills</h2>
+<textarea id="skills"></textarea>
+
+<h2>Projects</h2>
+<textarea id="projects"></textarea>
+
+<h2>Certifications</h2>
+<textarea id="certs"></textarea>
+
+<h2>Experience</h2>
+<textarea id="exp"></textarea>
+
+<h2>References</h2>
+<textarea id="refs"></textarea>
+
+<button onclick="saveResume()">Choose Template</button>
+<button onclick="autoFillResume()">✨ Auto Fill Sample</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

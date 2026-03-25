@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Certifications</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="cert-container">
+
+<h1>📜 Upload Certifications</h1>
+
+<div class="cert-form">
+
+<input id="title" placeholder="Certificate Title (e.g. Python Course)">
+<textarea id="desc" placeholder="What is this certificate about?"></textarea>
+
+<input id="certFile" type="file">
+
+<button onclick="uploadCert()">Upload Certificate</button>
+
+<p id="error" style="color:red;"></p>
+
+</div>
+
+<div id="certList" class="cert-grid"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

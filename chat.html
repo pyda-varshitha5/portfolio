@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>AI Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="main">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+<h2>AI Dashboard</h2>
+
+<button onclick="newChat()">+ New Chat</button>
+
+<div id="history"></div>
+
+<button onclick="toggleTheme()">🌙 Toggle Theme</button>
+
+</div>
+
+<!-- CHAT AREA -->
+<div class="chat-area">
+
+<div id="chatbox" class="chatbox"></div>
+
+<div class="input-area">
+
+<input id="msg" placeholder="Ask anything..." onkeypress="handleEnter(event)">
+
+<button onclick="startVoice()">🎤</button>
+
+<button onclick="send()">➤</button>
+<button onclick="newchat()">+ New Chat</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

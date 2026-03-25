@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Hackathon Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="hackathon-container">
+
+<h1>🏆 My Hackathons</h1>
+
+<div class="hack-form">
+
+<input id="name" placeholder="Hackathon Name">
+<input id="date" type="date">
+<input id="team" placeholder="Team Name">
+<input id="members" placeholder="Team Members (comma separated)">
+
+<input id="certificate" type="file">
+
+<button onclick="addHackathon()">Add Hackathon</button>
+
+<p id="error" style="color:red;"></p>
+
+</div>
+
+<div id="hackList" class="hack-grid"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

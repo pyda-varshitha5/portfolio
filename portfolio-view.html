@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>My Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="portfolioDisplay" class="portfolio"></div>
+
+<button onclick="window.print()">Download Portfolio</button>
+
+<script>
+
+let data = JSON.parse(localStorage.getItem("portfolio"));
+
+document.getElementById("portfolioDisplay").innerHTML = `
+
+<h1>${data.name}</h1>
+
+<p>${data.email} | ${data.phone} | ${data.location}</p>
+
+<h2>Professional Summary</h2>
+<p>${data.summary}</p>
+
+<h2>Skills</h2>
+<p>${data.skills}</p>
+
+<h2>Education</h2>
+<p>${data.degree} - ${data.college} (${data.year})</p>
+
+<h2>Projects</h2>
+<b>${data.project1}</b>
+<p>${data.desc1}</p>
+
+<b>${data.project2}</b>
+<p>${data.desc2}</p>
+
+<h2>Certifications</h2>
+<p>${data.certs}</p>
+
+<h2>Experience</h2>
+<p>${data.experience}</p>
+
+<h2>Hackathons</h2>
+<p>${data.hackathons}</p>
+
+<h2>Achievements</h2>
+<p>${data.achievements}</p>
+
+<h2>Links</h2>
+<p>GitHub: ${data.github}</p>
+<p>LinkedIn: ${data.linkedin}</p>
+
+`;
+
+</script>
+
+</body>
+</html>
